@@ -1,0 +1,9 @@
+name = "solana-depin-blinks"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+SNAPSHOT_URL = "https://nguyenhuuthang1206-byte.github.io/solana-depin-pulse/data/latest.json"
+FEE_BPS = "30"
+FEE_ACCOUNT = "2JLDWSNbnUdAJ73AdiHBzMDadznn2EVnHhSbyCbd8cpv"
